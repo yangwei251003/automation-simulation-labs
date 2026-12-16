@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>温室读屏实验 · 8051</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4eb;color:#17362d;font:16px/1.7 system-ui,sans-serif}main{margin:auto;max-width:720px;padding:4vh 5vw 40px;box-sizing:content-box}
+a{color:inherit}h1{font-size:clamp(28px,5vw,48px);margin:28px 0 4px}p{margin:8px 0 18px}section{padding:clamp(14px,4vw,38px);border-radius:14px;background:#203e37;color:#f4f2d9}
+header{font:13px monospace;letter-spacing:.12em;margin-bottom:16px;display:flex;justify-content:space-between}
+#lcd{background:#c9dc89;color:#192e27;text-align:center;white-space:pre;font:600 clamp(18px,6.1vw,48px)/1.28 Consolas,monospace;padding:15px 0;box-shadow:inset 0 3px 8px #0a25277a;border:4px solid #12261f}
+#buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:22px 0}button{border:0;background:#f6f3e4;color:#203e37;cursor:pointer;font:inherit;border-radius:6px;min-height:46px;padding:7px}
+small{display:block;font-size:13px}button[aria-pressed=true]{background:#ffcf7b}button:focus-visible,input:focus-visible{outline:3px solid #ffa465;outline-offset:3px}
+#release{font-size:14px;padding:8px 14px}label{display:inline-block;margin:12px 0 0 10px;font-size:14px}h2{font-size:19px}#reading{margin-top:18px;font-size:17px;font-weight:bold}
+</style></head><body>
+<main><a href="../../">← 自动化仿真实验集</a>
+<h1>谁在控制温室？</h1>
+<p>试着只接管风扇，再按一次将它关闭。观察右下角的 F 怎样变成 f。</p>
+<section aria-label="温室面板">
+<header><span>8051 / LCD 1602</span><span>读屏练习</span></header>
+<div id="lcd"><div id="top"></div><div id="bottom"></div></div>
+<div id="buttons"><button data-channel="F">风扇<small>P0.7</small></button><button data-channel="P">水泵<small>P0.6</small></button><button data-channel="L">补光<small>P0.5</small></button></div>
+<button id="release">全部自动 · P0.2</button><label><input id="error" type="checkbox"> 模拟温度失效</label>
+</section>
+<p id="reading" role="status"></p>
+<h2>怎么看这两行？</h2>
+<p>时间后的 A 表示全部自动，M 表示有手动覆盖。H 是湿度，S 是光照。最后三位依次对应风扇、水泵和补光。短横线表示自动，大写表示强制开，小写表示强制关。</p>
+<p>页面用固定读数演示主屏逻辑。切换风扇为手动时，固件也会暂停自动加热。这里不控制设备，未模拟传感器时序与电路。</p>
+<a href="https://github.com/yangwei251003/automation-simulation-labs/blob/main/mcu/greenhouse/main.c">核对固件源码 ↗</a></main>
+<script>
+const modes = [0,0,0]
+const keys = [...document.querySelectorAll('[data-channel]')]
+const fault = document.querySelector('#error')
+function render() {
+  const automatic = modes.every(n => !n)
+  document.querySelector('#top').textContent = '09:30:00' + (automatic ? 'A' : 'M') + (fault.checked ? ' T:--  ' : '+25.0°C')
+  document.querySelector('#bottom').textContent = 'H040% S060%  ' + keys.map((button,i) => {
+    const name = button.dataset.channel
+    button.setAttribute('aria-pressed', String(modes[i] !== 0))
+    return ['-',name,name.toLowerCase()][modes[i]]
+  }).join('')
+  document.querySelector('#reading').textContent = modes.map((mode,i) => ['风扇','水泵','补光'][i] + ['自动','强制开','强制关'][mode]).join(' · ') + (fault.checked ? ' · 温度无效' : '')
+}
+keys.forEach((button,i) => button.onclick = () => { modes[i] = modes[i] === 1 ? 2 : 1; render() })
+fault.onchange = render
+document.querySelector('#release').onclick = () => { modes.fill(0); render() }
+render()
+</script></body></html>
