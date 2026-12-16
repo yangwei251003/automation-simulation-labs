@@ -9,8 +9,16 @@ def frame(*data):
     seq = [len(data), *data]
     return seq + [reduce(xor, seq, 0)]
 
+FRAME_MAX = 8
+
+
+def valid_format(data):
+    return (len(data) >= 2 and all(type(b) is int and 0 <= b <= 255 for b in data)
+            and data[0] == len(data) - 2 and reduce(xor, data, 0) == 0)
+
+
 def valid(data):
-    return len(data) >= 2 and data[0] == len(data) - 2 and reduce(xor, data, 0) == 0
+    return valid_format(data) and 1 <= data[0] <= FRAME_MAX
 
 @dataclass
 class Slave:
@@ -52,6 +60,12 @@ class Network:
         return {'key': k, 'ok': outcomes, 'led1': self.slaves[1].led, 'led2': self.slaves[2].led}
 
 def main():
+    for length in (0, 1, 8, 9):
+        packet = frame(*range(length))
+        assert valid_format(packet)
+        assert valid(packet) == (1 <= length <= FRAME_MAX)
+        packet[-1] ^= 1
+        assert not valid(packet)
     n = Network()
     rows = [n.key(k) for k in range(1,7)]
     expected = [([True],True,False),([True],False,False),([True],False,True),

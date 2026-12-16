@@ -7,6 +7,11 @@ sbit LATCH_595 = P3^2;
 static unsigned char code heart[8] = {
     0x00, 0x66, 0xFF, 0xFF, 0x7E, 0x3C, 0x18, 0x00
 };
+/* Hold P3.3 low in the simulator for a non-symmetric orientation check. */
+sbit CORNER_TEST = P3^3;
+static unsigned char code corner[8] = {
+    0x80, 0x80, 0xE0, 0x00, 0x00, 0x00, 0x00, 0x00
+};
 static unsigned char code row_select[8] = {
     0xFE, 0xFD, 0xFB, 0xF7, 0xEF, 0xDF, 0xBF, 0x7F
 };
@@ -49,7 +54,7 @@ void main(void)
     for (;;) {
         for (row = 0; row < 8; ++row) {
             P2 = 0xFF;
-            write_595(heart[row]);
+            write_595(CORNER_TEST ? heart[row] : corner[row]);
             P2 = row_select[row];
             hold_row();
         }

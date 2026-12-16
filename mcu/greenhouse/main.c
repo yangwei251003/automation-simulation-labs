@@ -186,6 +186,7 @@ static void refresh(void) {
             top[i*3]='0'+(v>>4); top[i*3+1]='0'+(v&15);
             top[i*3+2]=(i==2?' ':':');
         }
+        top[8]=lock?'M':'A';
         if(reading_valid) {
             top[9]=degrees<0?'-':'+';
             tenth=(u16)(degrees<0?-degrees:degrees)*10/16;
@@ -226,9 +227,13 @@ static void scan_keys(void) {
             if((pressed&2) && limits[pos]
                  && (menu!=2 || limits[1]>limits[0])) limits[pos]--;
         } else {
-            pressed&=0xe0;
-            manual^=pressed;
-            lock|=pressed;
+            if(pressed&4) {  /* P0.2 on home screen: release all overrides */
+                manual=lock=0;
+            } else {
+                pressed&=0xe0;
+                manual^=pressed;
+                lock|=pressed;
+            }
         }
         refresh();
     }
@@ -272,4 +277,3 @@ void main(void) {
         }
     }
 }
-

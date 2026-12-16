@@ -12,7 +12,7 @@ sbit LOW_A=P3^0;
 sbit LOW_B=P3^1;
 
 static volatile u8 duty=50, tick=0, frames=0, ms_pending=0;
-static volatile u16 pulses=0, rpm=0;
+static volatile u16 pulses=0, sample_pulses=0;
 static volatile bit ready=1, running=0, forward=1;
 static u8 current_keys=0, previous_keys=0, equal_samples=0;
 static u16 key_repeat=0;
@@ -33,7 +33,7 @@ static void apply_bridge(void) {
 }
 
 void encoder(void) interrupt 2 {
-    pulses++;
+    if(pulses<3334u) pulses++;  /* 3334*30 exceeds the five-digit display */
 }
 void timer2(void) interrupt 5 using 1 {
     TF2=0;
@@ -41,7 +41,7 @@ void timer2(void) interrupt 5 using 1 {
         tick=0;
         if(++frames==100) {
             frames=0;
-            rpm=pulses*30;
+            sample_pulses=pulses;
             pulses=0;
             ready=1;
         }
@@ -61,7 +61,7 @@ static void lcd(bit value,u8 b) {
     _nop_(); LCD_E=1; _nop_(); _nop_(); LCD_E=0;
     wait_us(55);
 }
-static void number(u16 v,u8 width) {
+static void number(unsigned long v,u8 width) {
     char a[5];
     u8 i=width;
     do {a[--i]='0'+v%10; v/=10;} while(i);
@@ -76,10 +76,15 @@ static void lcd_init(void) {
     lcd(0,1); wait_us(2500);
 }
 static void refresh(void) {
-    u16 value;
+    unsigned long value;
+    u16 sample;
     bit f,r;
-    EA=0; value=rpm; ready=0; f=forward; r=running; EA=1;
-    lcd(0,0x80); text("V:"); number(value,5); text(" rpm ");
+    EA=0; sample=sample_pulses; ready=0; f=forward; r=running; EA=1;
+    value=(unsigned long)sample*30UL;
+    lcd(0,0x80); text("V:");
+    if(value>99999UL) text("OVER ");
+    else number(value,5);
+    text(" rpm ");
     if(!r) text("STOP");
     else if(f) text("FWD ");
     else text("REV ");
@@ -125,5 +130,3 @@ void main(void) {
         if(ready) refresh();
     }
 }
-
-
