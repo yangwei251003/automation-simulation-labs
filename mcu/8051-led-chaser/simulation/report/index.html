@@ -9,6 +9,9 @@
 <div class="verdict"><strong>原参数未通过电气检查。</strong>120Ω LED 电阻负载过重；200Ω 复位电阻在慢速上电时可能无法自动复位。下方灯光展示的是已验证的测试程序逻辑。</div>
 <section class="box"><div class="meta"><h2>查看流水灯运行记录</h2><span class="tag">Keil 实际执行记录</span></div><p class="small">回放 P0 寄存器的真实采样：两轮流水灯后全部熄灭。亮灭由逻辑值换算，亮度未模拟；不是实时 Proteus 仿真。</p>
 <div class="lamps" id="lamps"></div><div class="controls"><button class="primary" id="play">播放记录</button><button id="restart">从头回放</button><label for="speed" class="small">速度</label><select id="speed"><option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option></select><span id="active" class="small">全部熄灭</span></div>
+<div id="predict" style="padding:16px 0"><button id="guess">暂停猜 P0</button>
+ <span id="question"></span><div id="choices"></div><p role="status" id="verdict"></p>
+ <a href="../firmware/p0_trace.csv">对照 Keil CSV</a> · <a href="../../../../bench.html">返回时序实验台</a></div>
 <input id="timeline" type="range" min="0" max="3.370092" step="0.000001" value="0" aria-label="回放时间"><div class="numbers"><span id="time">0.000000 s</span><span id="port">P0 = 0xFF</span></div></section>
 <section class="box"><h2>电路仿真发现了什么</h2><div class="grid"><div class="metric"><span>原图单脚负载需求 / 120Ω</span><b class="bad">20.85 mA</b><span class="small">超过 AT89C51 单脚 10mA 稳态上限</span></div><div class="metric"><span>对照单脚负载需求 / 1.5kΩ</span><b class="good">2.20 mA</b><span class="small">八灯全亮约 17.57mA，低于 P0 端口 26mA 上限</span></div></div>
 <p class="small">负载需求是在 5V 电源、引脚低电平夹位 0.45V、示例黄色 LED 模型下测得，包含 10kΩ 上拉电流。过载芯片的真实输出电压和电流不由此模型预测。</p>
@@ -26,4 +29,26 @@ const lamps=document.querySelector('#lamps'),play=document.querySelector('#play'
 for(let i=0;i<8;i++){const el=document.createElement('div');el.className='lamp';el.innerHTML=`<div class="bulb" aria-hidden="true"></div><span>D${i+8}</span><small>P0.${i}</small>`;lamps.append(el);}
 function paint(){let val=255;for(const s of data.samples){if(s.time_s<=t)val=parseInt(s.P0,16);else break;}let on=[];Array.from(lamps.children).forEach((el,i)=>{const lit=!(val&(1<<i));el.classList.toggle('on',lit);el.setAttribute('aria-label',`D${i+8} ${lit?'亮':'灭'}`);if(lit)on.push('D'+(i+8));});document.querySelector('#active').textContent=on.length?on.join('、')+' 点亮':'全部熄灭';document.querySelector('#time').textContent=t.toFixed(6)+' s';document.querySelector('#port').textContent='P0 = 0x'+val.toString(16).toUpperCase().padStart(2,'0');slider.value=t;play.textContent=running?'暂停':'播放记录';}
 play.onclick=()=>{if(t>=end)t=0;running=!running;last=performance.now();paint();};document.querySelector('#restart').onclick=()=>{t=0;running=true;last=performance.now();paint();};slider.oninput=()=>{running=false;t=+slider.value;paint();};function frame(now){if(running){t=Math.min(end,t+(now-last)/1000*(+document.querySelector('#speed').value));if(t>=end)running=false;paint();}last=now;requestAnimationFrame(frame);}paint();requestAnimationFrame(frame);
+const elQ=id=>document.getElementById(id);
+function leaveQuiz(){
+ elQ('question').textContent='';elQ('choices').replaceChildren();elQ('verdict').textContent='';
+ elQ('port').style.visibility='visible';
+}
+for(const b of [play,elQ('restart'),slider])b.addEventListener(b===slider?'input':'click',leaveQuiz);
+let index=0;
+elQ('guess').onclick=()=>{
+ leaveQuiz();running=false;
+ const current=data.samples.findLastIndex(s=>s.time_s<=t)
+ index=current>0&&current<data.samples.length-1&&current!==index?current:index%16+1;
+ const row=data.samples[index];t=row.time_s;paint();
+ elQ('port').style.visibility='hidden';
+ elQ('question').textContent=' 第 '+index+' 号采样 · 哪个端口值对应亮灯？';
+ const code=parseInt(row.P0,16),hexQ=n=>'0x'+n.toString(16).toUpperCase().padStart(2,'0');
+ for(const v of [code,255-code,255].sort((x,y)=>x-y)){
+  const b=document.createElement('button');b.textContent=hexQ(v);b.onclick=()=>{
+   elQ('verdict').textContent=v===code?'正确 · CSV 索引 '+index+'，states '+row.states+'，P0 = '+row.P0+'。只有对应位为 0。':'再看低电平点亮，亮灯对应的那一位应为 0。';
+   if(v===code)elQ('port').style.visibility='visible';
+  };elQ('choices').append(b)
+ }
+};
 </script></html>

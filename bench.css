@@ -1,0 +1,281 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #edf3f3;
+  color: #173443;
+  margin: 0;
+  font:
+    16px/1.65 system-ui,
+    "Microsoft YaHei",
+    sans-serif;
+}
+main {
+  max-width: 1160px;
+  width: 94%;
+  margin: auto;
+  padding-bottom: 36px;
+}
+header,
+.row,
+nav,
+.line,
+.cells {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+header {
+  justify-content: space-between;
+  padding: 24px 0;
+  color: #48616b;
+  font-size: 14px;
+}
+a {
+  color: #005e6a;
+}
+nav a,
+button,
+select,
+input[type="number"] {
+  font: inherit;
+  background: white;
+  color: #194554;
+  border: 1px solid #a5babc;
+  text-decoration: none;
+  border-radius: 8px;
+  padding: 9px 14px;
+  cursor: pointer;
+}
+nav a {
+  font-size: 14px;
+  padding: 8px 12px;
+}
+nav a[aria-current],
+button.main,
+button[aria-pressed="true"] {
+  color: white;
+  background: #075961;
+}
+article {
+  margin: 20px 0;
+  background: #fff;
+  border-radius: 18px;
+  border: 1px solid #cededc;
+  padding: clamp(16px, 4vw, 44px);
+}
+h1 {
+  font-size: clamp(26px, 4vw, 41px);
+  line-height: 1.3;
+  margin: 0.2em 0;
+}
+small {
+  color: #0a6765;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+}
+p {
+  margin: 10px 0 20px;
+}
+footer {
+  margin-top: 24px;
+  font-size: 14px;
+  color: #45606a;
+  border-top: 1px solid #d2dedf;
+  padding-top: 20px;
+}
+.panel {
+  background: #102c39;
+  color: #e9fffb;
+  padding: clamp(12px, 3vw, 28px);
+  border-radius: 14px;
+  margin: 14px 0;
+  font-variant-numeric: tabular-nums;
+}
+.panel b {
+  color: #92eed3;
+  font-size: clamp(18px, 2.5vw, 26px);
+}
+.line {
+  margin: 14px 0;
+  flex-wrap: nowrap;
+  font-size: 14px;
+}
+.line > span {
+  width: 78px;
+  flex: none;
+}
+.track {
+  flex: 1;
+  display: flex;
+  position: relative;
+  min-width: 0;
+  height: 36px;
+  gap: 1px;
+}
+.track i {
+  flex: 1;
+  background: #294957;
+  border-radius: 4px;
+  font-style: normal;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  overflow: hidden;
+}
+.track .on {
+  background: #58d6af;
+  color: #103544;
+}
+.track .red {
+  background: #f47f74;
+  color: #29110a;
+}
+.track .yellow {
+  background: #ffd268;
+  color: #392700;
+}
+.track .blue {
+  background: #81bff1;
+  color: #0b2635;
+}
+.track .purple {
+  background: #dbafff;
+  color: #342046;
+}
+.track em {
+  position: absolute;
+  inset: -5px auto -5px 0;
+  border-left: 2px solid white;
+  filter: drop-shadow(0 0 2px #132733);
+}
+input[type="range"] {
+  width: 100%;
+  accent-color: #006758;
+  cursor: pointer;
+  min-height: 32px;
+}
+.cells {
+  justify-content: space-evenly;
+  margin: 10px 0;
+}
+.cells div {
+  text-align: center;
+  min-width: 115px;
+}
+.cells b {
+  display: block;
+}
+.grid8 {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  max-width: 320px;
+  gap: 4px;
+  margin: 16px auto;
+}
+.grid8 button {
+  padding: 0;
+  border: 1px solid #628797;
+  background: #264957;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.grid8 button.lit {
+  background: #ff938f;
+}
+.grid8 button.target {
+  outline: 3px solid #ffe372;
+  outline-offset: 1px;
+}
+svg {
+  width: 110px;
+  height: 110px;
+}
+.log {
+  display: grid;
+  gap: 7px;
+}
+.log button {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1fr;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  padding: 12px;
+  font-size: 14px;
+}
+.log code {
+  font-size: 15px;
+  font-weight: bold;
+  white-space: normal;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #df7926;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  nav {
+    gap: 5px;
+  }
+  nav a {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+  .line > span {
+    width: 50px;
+    font-size: 12px;
+  }
+  .track i {
+    font-size: 10px;
+  }
+  .track {
+    height: 28px;
+  }
+  .log button {
+    padding: 7px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  .log code {
+    font-size: 12px;
+  }
+  .row button {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .panel .cells {
+    gap: 4px;
+  }
+  .cells div {
+    min-width: 95px;
+  }
+  header {
+    padding: 12px 0;
+  }
+}
+.axis {
+  position: relative;
+  flex: 1;
+  height: 22px;
+  font-size: 12px;
+  color: #c0d7df;
+}
+.axis span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.line:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 550px) {
+  .track .tail {
+    font-size: 0;
+  }
+  .axis {
+    font-size: 10px;
+  }
+}

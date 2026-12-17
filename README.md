@@ -46,3 +46,7 @@ TIA Portal V17 中可在匹配的 PLC/HMI 工程下导入 SCL 和 Openness XML�
 ## 许可
 
 原创程序、仿真和文档采用 [MIT](LICENSE)。TIA Portal、WinCC、Proteus、Keil 与芯片库遵循各自提供方的许可。
+
+## 时序实验台
+
+[九项交互实验](https://yangwei251003.github.io/automation-simulation-labs/bench.html)。PLC 和计数器为源码时序推演，PWM 仪表用输入转速模拟脉冲取整，RS-485 为功能帧，点阵为逻辑位序。采样猜值沿用报告内的 Keil 数据。水系统复用原 WaterModel，每轮记录前 120 步。没有连接设备或更新固件。
