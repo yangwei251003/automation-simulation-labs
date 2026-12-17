@@ -1,0 +1,39 @@
+AT89C51 photo LED load demand R=1500 VCC=5.5 VOL=0.45
+* Pin voltage is a test clamp, NOT an AT89C51 transistor model.
+* Yellow LED model is illustrative: original diode part number unknown.
+VSUP vcc 0 5.5
+.model YELLOW D(Is=1e-19 N=2 Rs=2 Cjo=10p Eg=2.1)
+D0 vcc led0 YELLOW
+RLED0 led0 p0 1500
+RP0 vcc p0 10k
+VP0 p0 0 0.45
+D1 vcc led1 YELLOW
+RLED1 led1 p1 1500
+RP1 vcc p1 10k
+VP1 p1 0 0.45
+D2 vcc led2 YELLOW
+RLED2 led2 p2 1500
+RP2 vcc p2 10k
+VP2 p2 0 0.45
+D3 vcc led3 YELLOW
+RLED3 led3 p3 1500
+RP3 vcc p3 10k
+VP3 p3 0 0.45
+D4 vcc led4 YELLOW
+RLED4 led4 p4 1500
+RP4 vcc p4 10k
+VP4 p4 0 0.45
+D5 vcc led5 YELLOW
+RLED5 led5 p5 1500
+RP5 vcc p5 10k
+VP5 p5 0 0.45
+D6 vcc led6 YELLOW
+RLED6 led6 p6 1500
+RP6 vcc p6 10k
+VP6 p6 0 0.45
+D7 vcc led7 YELLOW
+RLED7 led7 p7 1500
+RP7 vcc p7 10k
+VP7 p7 0 0.45
+.op
+.end

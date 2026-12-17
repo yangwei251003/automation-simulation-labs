@@ -17,6 +17,14 @@
 | mcu/heart-matrix | 8051、74HC595 和 8×8 爱心点阵 | main.c、heart.hex |
 | mcu/rs485 | 8051 三节点固件与第九位寻址、校验、离线重试模型 | protocol_model.py、master、slave1、slave2 |
 
+## 独立模块与案例
+
+各目录保留自己的源码、使用说明及许可。请在所选子目录中安装依赖、运行或测试，避免混用环境和本地数据。
+
+- [8051-led-chaser](mcu/8051-led-chaser/) · [打开在线演示](https://yangwei251003.github.io/automation-simulation-labs/mcu/8051-led-chaser/simulation/report/)　AT89C51流水灯课堂：两份C固件、可编辑电路、Keil采样与单向ngspice负载模型。
+- [8051-two-digit-counter](mcu/8051-two-digit-counter/)　8051双位数码管计数器：C51源码、Proteus工程和可复现编译，实板待验证。
+
+
 ## 使用
 
 水系统浏览器演示可直接打开 HTML。其状态机用于教学展示，速度和液位是仿真量。

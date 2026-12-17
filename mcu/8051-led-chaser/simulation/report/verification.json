@@ -1,0 +1,10 @@
+{
+  "firmware_log_reconciled": true,
+  "P0_sequence_pass": true,
+  "time_range_s": [
+    0.2012100000000001,
+    0.20124699999999995
+  ],
+  "original_electrical_checks": "FAIL",
+  "scope": "software simulation and one-way load model; not hardware validation"
+}

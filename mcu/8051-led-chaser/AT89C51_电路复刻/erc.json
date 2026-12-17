@@ -1,0 +1,457 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-08T14:58:05",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/630948b2-37cc-4afb-9d11-5b2727601f17",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR001 隐藏的引脚 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0795
+                            },
+                            "uuid": "24f1b52f-9d5c-486e-8cf9-be5a36c57595"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR002 隐藏的引脚 1 [VCC, Power input, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.3208
+                            },
+                            "uuid": "ca851861-c0f2-44c5-b0f8-1f3dcbee407a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 29 [~{PSEN}, Output, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.4732
+                            },
+                            "uuid": "b7ff771c-2cde-4e54-a077-63da5ea89e3c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 30 [ALE, Output, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.4986
+                            },
+                            "uuid": "cf0aeffa-f3b2-4246-b8c0-c3eae63ebf66"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 1 [P1.0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.6002
+                            },
+                            "uuid": "e53303bb-8b66-4023-aa80-fea87cacb679"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 2 [P1.1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.6256
+                            },
+                            "uuid": "529a1e0b-4d30-4dff-972e-1684f5a1b74f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 3 [P1.2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.651
+                            },
+                            "uuid": "63e272d6-148a-438d-a99d-4cf73ed5bf84"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 4 [P1.3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.6764
+                            },
+                            "uuid": "8e613f55-8598-4490-9c08-47e31ffb1d20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 5 [P1.4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.7018
+                            },
+                            "uuid": "20b33ab7-9db5-4864-8328-e6fb7f74031e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 6 [P1.5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.7272
+                            },
+                            "uuid": "84845365-e825-48a4-b955-2d2482413a07"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 7 [P1.6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.7526
+                            },
+                            "uuid": "6c852081-c61c-45b3-8cda-c671759dc1f1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 8 [P1.7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.778
+                            },
+                            "uuid": "feed621e-6df4-4470-b951-f83d0253094f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 21 [P2.0/A8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.3462
+                            },
+                            "uuid": "90aa9c15-9cbf-4bd1-80c5-b6aea0970680"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 22 [P2.1/A9, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.3716
+                            },
+                            "uuid": "db72f5e2-4167-4dba-807e-0364943af2fb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 23 [P2.2/A10, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.397
+                            },
+                            "uuid": "2bbbb959-a1c3-48aa-af84-bf4dc3e683d1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 24 [P2.3/A11, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.4224
+                            },
+                            "uuid": "fff61b0a-ff3f-45a0-8c5a-db7b8b623994"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 25 [P2.4/A12, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.4478
+                            },
+                            "uuid": "50fb2445-27cf-46de-b5c0-2267d9276fed"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 26 [P2.5/A13, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.4732
+                            },
+                            "uuid": "15a25402-6c8b-458e-b555-6da94ee173b1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 27 [P2.6/A14, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.4986
+                            },
+                            "uuid": "930c537f-a309-427b-bf6f-72a5fdbdb71a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 28 [P2.7/A15, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.524
+                            },
+                            "uuid": "599e5348-45f7-47bd-8fca-344d2f3b3da5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 10 [P3.0/RXD, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.6002
+                            },
+                            "uuid": "67975b17-9e33-42d5-b8b8-3a45e5f911b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 11 [P3.1/TXD, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.6256
+                            },
+                            "uuid": "2dcd752b-bde7-4e4a-b249-c2bc9e19614e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 12 [P3.2/INT0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.651
+                            },
+                            "uuid": "e0bf1977-3263-4546-a5d1-93bd4f055abf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 13 [P3.3/INT1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.6764
+                            },
+                            "uuid": "46474e4a-8945-402d-86a1-321250db500e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 14 [P3.4/T0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.7018
+                            },
+                            "uuid": "519bf7cb-c6c9-4658-a516-511d71b78198"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 15 [P3.5/T1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.7272
+                            },
+                            "uuid": "541dba9b-8305-4bce-8802-4d8dcb820879"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 16 [P3.6/WR, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.7526
+                            },
+                            "uuid": "59ca75e0-8608-4675-92f8-c82bf8ec748c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 引脚 17 [P3.7/RD, Bidirectional, Line]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.778
+                            },
+                            "uuid": "dff6e8db-51ee-4022-b65c-7ee02d2b417c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        }
+    ],
+    "source": "AT89C51_replica.kicad_sch"
+}

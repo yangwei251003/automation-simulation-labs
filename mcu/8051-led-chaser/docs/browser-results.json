@@ -1,0 +1,28 @@
+[
+  {
+    "width": 1440,
+    "status": 200,
+    "checks": [
+      {
+        "trace_play_pause_seek_restart": true
+      }
+    ],
+    "page_errors": [],
+    "failed_resources": [],
+    "external_requests": [],
+    "overflow": false
+  },
+  {
+    "width": 390,
+    "status": 200,
+    "checks": [
+      {
+        "trace_play_pause_seek_restart": true
+      }
+    ],
+    "page_errors": [],
+    "failed_resources": [],
+    "external_requests": [],
+    "overflow": false
+  }
+]

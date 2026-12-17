@@ -1,0 +1,210 @@
+[
+  {
+    "R_LED_ohm": 120,
+    "sampled_lit_states": 16,
+    "pattern_matches_Keil": true,
+    "peak_LED_current_mA": 20.61930310045136,
+    "checks": [
+      {
+        "time_s": 0.101051,
+        "P0": "0xFE",
+        "LED_on": 8,
+        "LED_current_mA": 20.391735229315078
+      },
+      {
+        "time_s": 0.302279,
+        "P0": "0xFD",
+        "LED_on": 9,
+        "LED_current_mA": 20.395490621849138
+      },
+      {
+        "time_s": 0.503507,
+        "P0": "0xFB",
+        "LED_on": 10,
+        "LED_current_mA": 20.39549077681306
+      },
+      {
+        "time_s": 0.704735,
+        "P0": "0xF7",
+        "LED_on": 11,
+        "LED_current_mA": 20.39549077680553
+      },
+      {
+        "time_s": 0.9059630000000001,
+        "P0": "0xEF",
+        "LED_on": 12,
+        "LED_current_mA": 20.39549077680112
+      },
+      {
+        "time_s": 1.107191,
+        "P0": "0xDF",
+        "LED_on": 13,
+        "LED_current_mA": 20.39549077680769
+      },
+      {
+        "time_s": 1.308419,
+        "P0": "0xBF",
+        "LED_on": 14,
+        "LED_current_mA": 20.39549077680991
+      },
+      {
+        "time_s": 1.5096565,
+        "P0": "0x7F",
+        "LED_on": 15,
+        "LED_current_mA": 20.395427099832194
+      },
+      {
+        "time_s": 1.710885,
+        "P0": "0xFE",
+        "LED_on": 8,
+        "LED_current_mA": 20.395551102374377
+      },
+      {
+        "time_s": 1.912104,
+        "P0": "0xFD",
+        "LED_on": 9,
+        "LED_current_mA": 20.39549077681566
+      },
+      {
+        "time_s": 2.1133319999999998,
+        "P0": "0xFB",
+        "LED_on": 10,
+        "LED_current_mA": 20.395490776789195
+      },
+      {
+        "time_s": 2.31456,
+        "P0": "0xF7",
+        "LED_on": 11,
+        "LED_current_mA": 20.395490776832357
+      },
+      {
+        "time_s": 2.5157879999999997,
+        "P0": "0xEF",
+        "LED_on": 12,
+        "LED_current_mA": 20.39549077678233
+      },
+      {
+        "time_s": 2.717016,
+        "P0": "0xDF",
+        "LED_on": 13,
+        "LED_current_mA": 20.3954907768204
+      },
+      {
+        "time_s": 2.9182439999999996,
+        "P0": "0xBF",
+        "LED_on": 14,
+        "LED_current_mA": 20.39549077675832
+      },
+      {
+        "time_s": 3.119475,
+        "P0": "0x7F",
+        "LED_on": 15,
+        "LED_current_mA": 20.395470668260714
+      }
+    ]
+  },
+  {
+    "R_LED_ohm": 1500,
+    "sampled_lit_states": 16,
+    "pattern_matches_Keil": true,
+    "peak_LED_current_mA": 2.4392598497537206,
+    "checks": [
+      {
+        "time_s": 0.101051,
+        "P0": "0xFE",
+        "LED_on": 8,
+        "LED_current_mA": 1.7413374101024301
+      },
+      {
+        "time_s": 0.302279,
+        "P0": "0xFD",
+        "LED_on": 9,
+        "LED_current_mA": 1.7413374104711579
+      },
+      {
+        "time_s": 0.503507,
+        "P0": "0xFB",
+        "LED_on": 10,
+        "LED_current_mA": 1.7413374104714112
+      },
+      {
+        "time_s": 0.704735,
+        "P0": "0xF7",
+        "LED_on": 11,
+        "LED_current_mA": 1.7413374104712813
+      },
+      {
+        "time_s": 0.9059630000000001,
+        "P0": "0xEF",
+        "LED_on": 12,
+        "LED_current_mA": 1.7413374104713342
+      },
+      {
+        "time_s": 1.107191,
+        "P0": "0xDF",
+        "LED_on": 13,
+        "LED_current_mA": 1.7413374104706412
+      },
+      {
+        "time_s": 1.308419,
+        "P0": "0xBF",
+        "LED_on": 14,
+        "LED_current_mA": 1.7413374104706416
+      },
+      {
+        "time_s": 1.5096565,
+        "P0": "0x7F",
+        "LED_on": 15,
+        "LED_current_mA": 1.7413374049611963
+      },
+      {
+        "time_s": 1.710885,
+        "P0": "0xFE",
+        "LED_on": 8,
+        "LED_current_mA": 1.7413374156915185
+      },
+      {
+        "time_s": 1.912104,
+        "P0": "0xFD",
+        "LED_on": 9,
+        "LED_current_mA": 1.7413374104710744
+      },
+      {
+        "time_s": 2.1133319999999998,
+        "P0": "0xFB",
+        "LED_on": 10,
+        "LED_current_mA": 1.741337410471216
+      },
+      {
+        "time_s": 2.31456,
+        "P0": "0xF7",
+        "LED_on": 11,
+        "LED_current_mA": 1.7413374104723673
+      },
+      {
+        "time_s": 2.5157879999999997,
+        "P0": "0xEF",
+        "LED_on": 12,
+        "LED_current_mA": 1.7413374104712163
+      },
+      {
+        "time_s": 2.717016,
+        "P0": "0xDF",
+        "LED_on": 13,
+        "LED_current_mA": 1.7413374104738708
+      },
+      {
+        "time_s": 2.9182439999999996,
+        "P0": "0xBF",
+        "LED_on": 14,
+        "LED_current_mA": 1.7413374104722674
+      },
+      {
+        "time_s": 3.119475,
+        "P0": "0x7F",
+        "LED_on": 15,
+        "LED_current_mA": 1.7413374087316713
+      }
+    ]
+  }
+]

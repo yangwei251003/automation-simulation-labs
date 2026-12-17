@@ -1,0 +1,10 @@
+{
+  "schematic": "PASS",
+  "components": 26,
+  "nets_checked": 23,
+  "firmware_keil_simulator": "PASS",
+  "samples": 17,
+  "step_seconds_min": 0.201227,
+  "step_seconds_max": 0.201254,
+  "proteus_integrated_simulation": "NOT_COMPLETED"
+}

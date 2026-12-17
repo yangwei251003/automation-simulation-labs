@@ -1,0 +1,102 @@
+{
+  "tool": "Keil uVision 8051 Simulator (S8051.dll)",
+  "clock_hz": 12000000,
+  "clocks_per_machine_cycle": 12,
+  "active_low": true,
+  "sample_count": 18,
+  "sequence_pass": true,
+  "step_interval_s_min": 0.2012100000000001,
+  "step_interval_s_max": 0.20124699999999995,
+  "samples": [
+    {
+      "states": 406,
+      "time_s": 0.000406,
+      "P0": "0xFF"
+    },
+    {
+      "states": 437,
+      "time_s": 0.000437,
+      "P0": "0xFE"
+    },
+    {
+      "states": 201665,
+      "time_s": 0.201665,
+      "P0": "0xFD"
+    },
+    {
+      "states": 402893,
+      "time_s": 0.402893,
+      "P0": "0xFB"
+    },
+    {
+      "states": 604121,
+      "time_s": 0.604121,
+      "P0": "0xF7"
+    },
+    {
+      "states": 805349,
+      "time_s": 0.805349,
+      "P0": "0xEF"
+    },
+    {
+      "states": 1006577,
+      "time_s": 1.006577,
+      "P0": "0xDF"
+    },
+    {
+      "states": 1207805,
+      "time_s": 1.207805,
+      "P0": "0xBF"
+    },
+    {
+      "states": 1409033,
+      "time_s": 1.409033,
+      "P0": "0x7F"
+    },
+    {
+      "states": 1610280,
+      "time_s": 1.61028,
+      "P0": "0xFE"
+    },
+    {
+      "states": 1811490,
+      "time_s": 1.81149,
+      "P0": "0xFD"
+    },
+    {
+      "states": 2012718,
+      "time_s": 2.012718,
+      "P0": "0xFB"
+    },
+    {
+      "states": 2213946,
+      "time_s": 2.213946,
+      "P0": "0xF7"
+    },
+    {
+      "states": 2415174,
+      "time_s": 2.415174,
+      "P0": "0xEF"
+    },
+    {
+      "states": 2616402,
+      "time_s": 2.616402,
+      "P0": "0xDF"
+    },
+    {
+      "states": 2817630,
+      "time_s": 2.81763,
+      "P0": "0xBF"
+    },
+    {
+      "states": 3018858,
+      "time_s": 3.018858,
+      "P0": "0x7F"
+    },
+    {
+      "states": 3220092,
+      "time_s": 3.220092,
+      "P0": "0xFF"
+    }
+  ]
+}

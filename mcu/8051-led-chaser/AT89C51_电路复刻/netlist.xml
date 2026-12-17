@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>AT89C51_replica.kicad_sch</source>
+    <date>2026-09-08T14:58:04</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>AT89C51_replica.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>30pF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76702a60-e541-461d-bf91-557929382279</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>30pF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="C" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e48e5b68-9e09-4bd9-be9e-a3631a303149</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="CP" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97bf169a-90bd-4b78-b1e3-63be3418252c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3013c29e-5863-4445-ad99-69be570026bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4cca93b-1874-43a6-90d0-4186c8015659</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f584abbc-d45c-4d85-997c-38d2457bb2af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06a40d6b-c8ea-4b66-872c-8c917f822368</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e25126dd-c13c-4dfa-a8d1-2bc08679ec93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14945a40-8b7b-45ff-b5e3-a46f252adbaa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac401b8d-defc-47f7-a25c-460ff0d2e89c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>LED-YELLOW</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="LED" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39bbeeec-0940-4044-9b8c-e539b09b1dd6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>200</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d008db0a-7fc7-41b7-ac55-589a75d67575</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4aca452-c5f5-4ae7-89d9-20ea4dcc3653</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d465bf95-83f6-48a5-ae84-969c56271d1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4ba366a-0e28-4958-903d-93a9601b200c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8e19ed2-05d6-4ce9-9340-c43b9def5cd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a203bd28-40e7-42ed-9506-e96f90f05bf9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab3541d7-733b-4da4-b5fa-508f8dd158a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2934eb2-a96c-418b-8818-3adf5944ff27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>120</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="R" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a26c6a9-2872-44db-ae12-2e30458eb7d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="RP1">
+      <value>10k</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="RN8" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cee69dff-0cba-44cc-8b43-3c55d834957b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW-PUSH</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="SW" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9c19a33a-c9c0-4858-a66a-520aa588f511</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>AT89C51</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="AT89C51" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5861623-d309-43e4-939f-e54ee9544334</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="9"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="40"/>
+            <pin num="20"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="36"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="32"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="X1">
+      <value>CRYSTAL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Replica" part="Crystal" description=""/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="AT89C51_replica.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>551bae19-3154-4cc8-bccb-32c650455177</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Replica" part="AT89C51">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AT89C51</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1.0" type="bidirectional"/>
+        <pin num="2" name="P1.1" type="bidirectional"/>
+        <pin num="3" name="P1.2" type="bidirectional"/>
+        <pin num="4" name="P1.3" type="bidirectional"/>
+        <pin num="5" name="P1.4" type="bidirectional"/>
+        <pin num="6" name="P1.5" type="bidirectional"/>
+        <pin num="7" name="P1.6" type="bidirectional"/>
+        <pin num="8" name="P1.7" type="bidirectional"/>
+        <pin num="9" name="RST" type="input"/>
+        <pin num="10" name="P3.0/RXD" type="bidirectional"/>
+        <pin num="11" name="P3.1/TXD" type="bidirectional"/>
+        <pin num="12" name="P3.2/INT0" type="bidirectional"/>
+        <pin num="13" name="P3.3/INT1" type="bidirectional"/>
+        <pin num="14" name="P3.4/T0" type="bidirectional"/>
+        <pin num="15" name="P3.5/T1" type="bidirectional"/>
+        <pin num="16" name="P3.6/WR" type="bidirectional"/>
+        <pin num="17" name="P3.7/RD" type="bidirectional"/>
+        <pin num="18" name="XTAL2" type="output"/>
+        <pin num="19" name="XTAL1" type="input"/>
+        <pin num="20" name="GND" type="power_in"/>
+        <pin num="21" name="P2.0/A8" type="bidirectional"/>
+        <pin num="22" name="P2.1/A9" type="bidirectional"/>
+        <pin num="23" name="P2.2/A10" type="bidirectional"/>
+        <pin num="24" name="P2.3/A11" type="bidirectional"/>
+        <pin num="25" name="P2.4/A12" type="bidirectional"/>
+        <pin num="26" name="P2.5/A13" type="bidirectional"/>
+        <pin num="27" name="P2.6/A14" type="bidirectional"/>
+        <pin num="28" name="P2.7/A15" type="bidirectional"/>
+        <pin num="29" name="~{PSEN}" type="output"/>
+        <pin num="30" name="ALE" type="output"/>
+        <pin num="31" name="~{EA}" type="input"/>
+        <pin num="32" name="P0.7/AD7" type="bidirectional"/>
+        <pin num="33" name="P0.6/AD6" type="bidirectional"/>
+        <pin num="34" name="P0.5/AD5" type="bidirectional"/>
+        <pin num="35" name="P0.4/AD4" type="bidirectional"/>
+        <pin num="36" name="P0.3/AD3" type="bidirectional"/>
+        <pin num="37" name="P0.2/AD2" type="bidirectional"/>
+        <pin num="38" name="P0.1/AD1" type="bidirectional"/>
+        <pin num="39" name="P0.0/AD0" type="bidirectional"/>
+        <pin num="40" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">30pF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="CP">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+" type="passive"/>
+        <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="Crystal">
+      <fields>
+        <field name="Reference">X</field>
+        <field name="Value">CRYSTAL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="LED">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED-YELLOW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">120</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="RN8">
+      <fields>
+        <field name="Reference">RP</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="COM" type="passive"/>
+        <pin num="2" name="R1" type="passive"/>
+        <pin num="3" name="R2" type="passive"/>
+        <pin num="4" name="R3" type="passive"/>
+        <pin num="5" name="R4" type="passive"/>
+        <pin num="6" name="R5" type="passive"/>
+        <pin num="7" name="R6" type="passive"/>
+        <pin num="8" name="R7" type="passive"/>
+        <pin num="9" name="R8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Replica" part="SW">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW-PUSH</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Replica">
+      <uri>${KIPRJMOD}/Replica.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="GND" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="GND_20" pintype="power_in"/>
+    </net>
+    <net code="2" name="Net-(C3--)" class="Default">
+      <node ref="C3" pin="2" pinfunction="-_2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="RST_9" pintype="input"/>
+    </net>
+    <net code="3" name="Net-(D8-K)" class="Default">
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="Net-(D9-K)" class="Default">
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="Net-(D10-K)" class="Default">
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="Net-(D11-K)" class="Default">
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="Net-(D12-K)" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="Net-(D13-K)" class="Default">
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="Net-(D14-K)" class="Default">
+      <node ref="D14" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(D15-K)" class="Default">
+      <node ref="D15" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(RP1-R1)" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="2" pinfunction="R1_2" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="P0.0/AD0_39" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="Net-(RP1-R2)" class="Default">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="3" pinfunction="R2_3" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="P0.1/AD1_38" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="Net-(RP1-R3)" class="Default">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="4" pinfunction="R3_4" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="P0.2/AD2_37" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="Net-(RP1-R4)" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="5" pinfunction="R4_5" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="P0.3/AD3_36" pintype="bidirectional"/>
+    </net>
+    <net code="15" name="Net-(RP1-R5)" class="Default">
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="6" pinfunction="R5_6" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="P0.4/AD4_35" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="Net-(RP1-R6)" class="Default">
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="7" pinfunction="R6_7" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="P0.5/AD5_34" pintype="bidirectional"/>
+    </net>
+    <net code="17" name="Net-(RP1-R7)" class="Default">
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="8" pinfunction="R7_8" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="P0.6/AD6_33" pintype="bidirectional"/>
+    </net>
+    <net code="18" name="Net-(RP1-R8)" class="Default">
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="RP1" pin="9" pinfunction="R8_9" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="P0.7/AD7_32" pintype="bidirectional"/>
+    </net>
+    <net code="19" name="Net-(U1-XTAL1)" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="XTAL1_19" pintype="input"/>
+      <node ref="X1" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="Net-(U1-XTAL2)" class="Default">
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="XTAL2_18" pintype="output"/>
+      <node ref="X1" pin="2" pintype="passive"/>
+    </net>
+    <net code="21" name="VCC" class="Default">
+      <node ref="C3" pin="1" pinfunction="+_1" pintype="passive"/>
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D14" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D15" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="RP1" pin="1" pinfunction="COM_1" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="~{EA}_31" pintype="input"/>
+      <node ref="U1" pin="40" pinfunction="VCC_40" pintype="power_in"/>
+    </net>
+    <net code="22" name="unconnected-(U1-ALE-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="ALE_30" pintype="output"/>
+    </net>
+    <net code="23" name="unconnected-(U1-P1.0-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="P1.0_1" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="unconnected-(U1-P1.1-Pad2)" class="Default">
+      <node ref="U1" pin="2" pinfunction="P1.1_2" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="unconnected-(U1-P1.2-Pad3)" class="Default">
+      <node ref="U1" pin="3" pinfunction="P1.2_3" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="unconnected-(U1-P1.3-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="P1.3_4" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="unconnected-(U1-P1.4-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="P1.4_5" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="unconnected-(U1-P1.5-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="P1.5_6" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="unconnected-(U1-P1.6-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="P1.6_7" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="unconnected-(U1-P1.7-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="P1.7_8" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="unconnected-(U1-P2.0/A8-Pad21)" class="Default">
+      <node ref="U1" pin="21" pinfunction="P2.0/A8_21" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="unconnected-(U1-P2.1/A9-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="P2.1/A9_22" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="unconnected-(U1-P2.2/A10-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="P2.2/A10_23" pintype="bidirectional"/>
+    </net>
+    <net code="34" name="unconnected-(U1-P2.3/A11-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="P2.3/A11_24" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="unconnected-(U1-P2.4/A12-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="P2.4/A12_25" pintype="bidirectional"/>
+    </net>
+    <net code="36" name="unconnected-(U1-P2.5/A13-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="P2.5/A13_26" pintype="bidirectional"/>
+    </net>
+    <net code="37" name="unconnected-(U1-P2.6/A14-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="P2.6/A14_27" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="unconnected-(U1-P2.7/A15-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="P2.7/A15_28" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="unconnected-(U1-P3.0/RXD-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="P3.0/RXD_10" pintype="bidirectional"/>
+    </net>
+    <net code="40" name="unconnected-(U1-P3.1/TXD-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="P3.1/TXD_11" pintype="bidirectional"/>
+    </net>
+    <net code="41" name="unconnected-(U1-P3.2/INT0-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="P3.2/INT0_12" pintype="bidirectional"/>
+    </net>
+    <net code="42" name="unconnected-(U1-P3.3/INT1-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="P3.3/INT1_13" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="unconnected-(U1-P3.4/T0-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="P3.4/T0_14" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="unconnected-(U1-P3.5/T1-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="P3.5/T1_15" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="unconnected-(U1-P3.6/WR-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="P3.6/WR_16" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="unconnected-(U1-P3.7/RD-Pad17)" class="Default">
+      <node ref="U1" pin="17" pinfunction="P3.7/RD_17" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="unconnected-(U1-~{PSEN}-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="~{PSEN}_29" pintype="output"/>
+    </net>
+  </nets>
+</export>
